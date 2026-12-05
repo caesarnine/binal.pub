@@ -111,9 +111,9 @@ main { min-width: 0; }
   .view-home .post-preview h2 { font-size: 1.65rem; }
 }
 @media(max-width:760px) {
-  .site-header { min-height: 82px; padding: 18px 24px; gap: 20px; }
+  .site-header { min-height: 82px; padding: 18px 24px; flex-wrap: wrap; gap: 12px 20px; }
   .wordmark { font-size: 1.7rem; }
-  .site-header nav { font-size: .95rem; gap: 20px; }
+  .site-header nav { font-size: .95rem; flex-wrap: wrap; gap: 12px 20px; }
   .page-column { padding: 0 24px; }
   .garden-landscape { height: 190px; }
   .garden-hero .garden-landscape { height: 430px; }
